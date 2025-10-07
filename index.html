@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NSF STEM K-12 AI Learning Hub</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for the "Inter" font and primary color palette -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'nsf-blue': '#164E63', // Dark Teal/Blue for primary
+                        'nsf-light': '#F0F9FF', // Light blue/off-white background
+                        'nsf-accent': '#1D4ED8', // Tailwind blue-700 for actions
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for professional polish and responsiveness */
+        .card-shadow {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.03);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-shadow:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        /* Custom style for the timeline dots */
+        .timeline-dot {
+            background-color: var(--tw-nsf-accent);
+            border: 4px solid var(--tw-nsf-light);
+        }
+    </style>
+</head>
+<body class="font-sans bg-nsf-light text-gray-800 antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-lg sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="text-2xl font-extrabold text-nsf-blue tracking-tight">
+                AI Learning Hub <span class="text-nsf-accent text-base font-normal block sm:inline-block">(NSF STEM K-12)</span>
+            </div>
+            <nav class="hidden md:flex space-x-6 text-nsf-blue font-semibold">
+                <a href="#mission" class="hover:text-nsf-accent transition duration-150">Our Mission</a>
+                <a href="#activities" class="hover:text-nsf-accent transition duration-150">Activities</a>
+                <a href="#budget-timeline" class="hover:text-nsf-accent transition duration-150">Budget & Timeline</a>
+                <a href="#team" class="hover:text-nsf-accent transition duration-150">Team & Partners</a>
+            </nav>
+            <a href="#contact" class="px-4 py-2 bg-nsf-accent text-white rounded-lg hover:bg-blue-800 transition duration-150 font-medium hidden sm:block">
+                Get Involved
+            </a>
+            <!-- Mobile Menu Placeholder -->
+            <button class="md:hidden text-nsf-blue p-2 rounded-lg hover:bg-gray-100">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-nsf-blue text-white py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl sm:text-6xl font-extrabold mb-4 leading-tight">
+                Empowering the Next Generation of AI Thinkers
+            </h1>
+            <p class="text-xl sm:text-2xl font-light max-w-3xl mx-auto mb-8 opacity-90">
+                Developing, piloting, and disseminating innovative K-12 curriculum and digital resources to infuse **AI literacy** into classrooms nationwide.
+            </p>
+            <a href="#activities" class="inline-flex items-center px-8 py-3 text-lg font-bold bg-white text-nsf-accent rounded-xl shadow-2xl hover:bg-gray-200 transition duration-300 transform hover:scale-105">
+                Explore Our Resources
+                <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Core Activities Section -->
+    <section id="activities" class="py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-nsf-blue mb-4 text-center">
+                Project Pillars: AI Unplugged, Infused, & Powered
+            </h2>
+            <p class="text-xl text-gray-600 mb-12 text-center max-w-4xl mx-auto">
+                Our work is structured around three key, evidence-based approaches to make complex AI concepts accessible and engaging for all K-12 students.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Pillar 1: Unplugged -->
+                <div class="bg-white p-6 sm:p-8 rounded-xl card-shadow border-t-4 border-nsf-accent">
+                    <div class="text-4xl text-nsf-accent mb-4">💡</div>
+                    <h3 class="text-2xl font-bold text-nsf-blue mb-3"><a href="https://clarkngo.github.io/AI-Unplugged/">AI Unplugged</a></h3>
+                    <p class="text-gray-600">Hands-on, computational thinking activities that teach core AI concepts—like machine learning, algorithms, and data bias—without requiring a computer. Focus on ethics and fairness.</p>
+                </div>
+
+                <!-- Pillar 2: Infused -->
+                <div class="bg-white p-6 sm:p-8 rounded-xl card-shadow border-t-4 border-nsf-accent">
+                    <div class="text-4xl text-nsf-accent mb-4">📚</div>
+                    <h3 class="text-2xl font-bold text-nsf-blue mb-3"><a href="https://clarkngo.github.io/curriculum-infusion/">Curriculum Infusion</a></h3>
+                    <p class="text-gray-600">Integrating AI literacy modules directly into existing K-12 subjects (ELA, History, Art, Math). We provide seamless, low-lift lesson plans and educator professional development.</p>
+                </div>
+
+                <!-- Pillar 3: Powered -->
+                <div class="bg-white p-6 sm:p-8 rounded-xl card-shadow border-t-4 border-nsf-accent">
+                    <div class="text-4xl text-nsf-accent mb-4">💻</div>
+                    <h3 class="text-2xl font-bold text-nsf-blue mb-3"><a href="https://clarkngo.github.io/AI-tools/">AI-Powered Tools</a></h3>
+                    <p class="text-gray-600">Development and testing of innovative digital tools and simulations (e.g., interactive visualizations, AI co-authoring story generators) that engage students directly with technology.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Budget & Timeline Section (NEW) -->
+    <section id="budget-timeline" class="py-16 sm:py-24 bg-gray-50 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-nsf-blue mb-12 text-center">
+                Project Budget & Implementation
+            </h2>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Budget Summary Card -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-200">
+                    <div class="mb-6 pb-4 border-b">
+                        <span class="text-sm font-semibold text-gray-500 block">3-Year Grand Total Request</span>
+                        <p class="text-5xl font-extrabold text-nsf-accent">$236,254</p>
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold text-nsf-blue mb-4">Key Resource Allocation (Direct Costs)</h3>
+                    <div class="space-y-4">
+                        <!-- Personnel -->
+                        <div class="flex justify-between items-center pb-2 border-b border-gray-100">
+                            <span class="font-medium text-gray-700">Personnel & Fringe (RA, PI, UG Asst.)</span>
+                            <span class="font-bold text-nsf-blue">$114,400</span>
+                        </div>
+                        <!-- Program Development & Travel -->
+                        <div class="flex justify-between items-center pb-2 border-b border-gray-100">
+                            <span class="font-medium text-gray-700">Travel & Professional Development (Conferences/PD)</span>
+                            <span class="font-bold text-nsf-blue">$22,500</span>
+                        </div>
+                        <!-- Tech & Software -->
+                        <div class="flex justify-between items-center pb-2 border-b border-gray-100">
+                            <span class="font-medium text-gray-700">Technology, Hosting & Software Licenses (AI Tools)</span>
+                            <span class="font-bold text-nsf-blue">$12,300</span>
+                        </div>
+                        <!-- Evaluation & Participant Support -->
+                        <div class="flex justify-between items-center pb-2 border-b border-gray-100">
+                            <span class="font-medium text-gray-700">Evaluation & Participant Support (Stipends/Prizes)</span>
+                            <span class="font-bold text-nsf-blue">$17,500</span>
+                        </div>
+                        <!-- Indirect Costs -->
+                        <div class="flex justify-between items-center pt-2 font-bold text-lg text-gray-800 border-t-2 border-gray-200">
+                            <span class="text-nsf-blue">Indirect Costs (20% MTDC Estimate)</span>
+                            <span class="text-nsf-blue">$39,375</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-4 italic">Note: Costs reflect CityU rates with 3% annual inflation applied to salaries.</p>
+                </div>
+                
+                <!-- Detailed Timeline -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-200">
+                    <h3 class="text-2xl font-bold text-nsf-blue mb-4">Project Implementation Timeline</h3>
+                    <ol class="relative border-l border-nsf-accent space-y-8 pl-4">
+                        <!-- Year 1 -->
+                        <li class="ml-6">
+                            <span class="absolute flex items-center justify-center w-3 h-3 rounded-full -left-1.5 timeline-dot bg-nsf-accent"></span>
+                            <h4 class="font-semibold text-gray-900 text-xl">Year 1: Foundation & Pilot (Months 1-12)</h4>
+                            <p class="text-sm text-gray-600 mt-1">Recruit team/partners, **Finalize curriculum design**, Build AI-Hub website infrastructure, Conduct small-scale classroom piloting, Initial PD.</p>
+                        </li>
+                        <!-- Year 2 -->
+                        <li class="ml-6">
+                            <span class="absolute flex items-center justify-center w-3 h-3 rounded-full -left-1.5 timeline-dot bg-nsf-accent"></span>
+                            <h4 class="font-semibold text-gray-900 text-xl">Year 2: Scaling & Research (Months 13-24)</h4>
+                            <p class="text-sm text-gray-600 mt-1">**Scale curriculum/testing** to new sites, Launch multilingual adaptations, Full data collection and evaluation, Mid-project dissemination (conferences/publications).</p>
+                        </li>
+                        <!-- Year 3 -->
+                        <li class="ml-6">
+                            <span class="absolute flex items-center justify-center w-3 h-3 rounded-full -left-1.5 timeline-dot bg-nsf-accent"></span>
+                            <h4 class="font-semibold text-gray-900 text-xl">Year 3: Impact & Sustainability (Months 25-36)</h4>
+                            <p class="text-sm text-gray-600 mt-1">Integrate advanced tools, Conduct **summative evaluation**, Offer 'train the trainer' PD, Final reports, Develop sustainability plan for open resource release.</p>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Mission & Evaluation Section -->
+    <section id="mission" class="bg-white py-16 sm:py-24 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <!-- Mission Text -->
+            <div>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-nsf-blue mb-4">
+                    Our Commitment to STEM Equity
+                </h2>
+                <p class="text-lg text-gray-600 mb-6">
+                    Funded by the National Science Foundation (NSF), our project addresses the critical need for early and equitable exposure to Artificial Intelligence. We are committed to rigorous, evidence-based evaluation and continuous improvement across all resources.
+                </p>
+                <ul class="space-y-4 text-gray-700">
+                    <li class="flex items-start">
+                        <svg class="flex-shrink-0 w-6 h-6 text-green-500 mr-3 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        <span class="font-medium">External Evaluation:</span> Rigorous assessment by an independent consultant (as detailed in the budget) to ensure measurable impact.
+                    </li>
+                    <li class="flex items-start">
+                        <svg class="flex-shrink-0 w-6 h-6 text-green-500 mr-3 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        <span class="font-medium">Broad Dissemination:</span> Sharing findings and resources via open access, conference presentations (AAAI, AERA, ISTE), and robust web platform maintenance.
+                    </li>
+                    <li class="flex items-start">
+                        <svg class="flex-shrink-0 w-6 h-6 text-green-500 mr-3 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        <span class="font-medium">Educator Stipends:</span> Directly compensating teachers and professional development leaders for their time and valuable feedback.
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Removed Project Timeline/Visual from this section -->
+            <div class="p-8 rounded-xl">
+                <h3 class="text-xl font-bold text-nsf-blue mb-4">Project Overview and Governance</h3>
+                <p class="text-gray-600">The project maintains a strong governance structure focused on accountability, data security, and ethical deployment of educational AI tools. All activities are guided by the highest standards of research integrity.</p>
+                <div class="mt-6">
+                    <img src="https://placehold.co/600x300/F0F9FF/164E63?text=Project+Governance+Placeholder" class="rounded-lg w-full h-auto shadow-md" alt="Placeholder graphic for project governance and compliance." onerror="this.onerror=null; this.src='https://placehold.co/600x300/F0F9FF/164E63?text=Project+Governance+Placeholder'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team/Partners CTA Section -->
+    <section id="team" class="py-16 sm:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-nsf-blue mb-4">
+                Join the Network
+            </h2>
+            <p class="text-xl text-gray-600 mb-10 max-w-3xl mx-auto">
+                Our project thrives on collaboration with educators, researchers, and community organizations.
+            </p>
+
+            <div class="flex flex-col md:flex-row justify-center space-y-6 md:space-y-0 md:space-x-8">
+                <div class="p-6 bg-white rounded-xl card-shadow w-full md:w-1/3">
+                    <h3 class="text-xl font-bold text-nsf-accent mb-2">Educator PD</h3>
+                    <p class="text-gray-600 mb-4">Engage in our virtual workshops and receive stipends for piloting materials in your classroom.</p>
+                    <a href="#" class="text-nsf-blue hover:text-nsf-accent font-semibold flex items-center justify-center">
+                        View Workshops →
+                    </a>
+                </div>
+
+                <div class="p-6 bg-white rounded-xl card-shadow w-full md:w-1/3">
+                    <h3 class="text-xl font-bold text-nsf-accent mb-2">Research Partners</h3>
+                    <p class="text-gray-600 mb-4">Collaborate on data analysis and evaluation. Access our publications and preliminary findings.</p>
+                    <a href="#" class="text-nsf-blue hover:text-nsf-accent font-semibold flex items-center justify-center">
+                        Read Our Reports →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Contact -->
+    <footer id="contact" class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div>
+                <h4 class="text-lg font-bold mb-3 text-nsf-accent">AI Learning Hub</h4>
+                <p class="text-sm text-gray-400">
+                    A project supported by the National Science Foundation (NSF) dedicated to K-12 STEM education.
+                </p>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-3">Quick Links</h4>
+                <ul class="space-y-2 text-sm text-gray-400">
+                    <li><a href="#activities" class="hover:text-white">Our Modules</a></li>
+                    <li><a href="#budget-timeline" class="hover:text-white">Budget & Timeline</a></li>
+                    <li><a href="#" class="hover:text-white">Pilot Program</a></li>
+                    <li><a href="#" class="hover:text-white">Publications</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-3">Connect</h4>
+                <p class="text-sm text-gray-400">
+                    Email: ngoclarkjason@cityuniversity.edu<br>
+                    PI: Clark Ngo
+                </p>
+                <p class="text-xs text-gray-500 mt-2">
+                    Site built by: Clark Ngo, City University of Seattle
+                </p>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-3">Funding & Compliance</h4>
+                <p class="text-sm text-gray-400">
+                    This material is based upon work supported by the National Science Foundation under Grant No. NSF 25-545. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Science Foundation.
+                </p>
+            </div>
+        </div>
+        <div class="text-center text-sm text-gray-500 mt-8 border-t border-gray-700 pt-4">
+            &copy; <span id="year"></span> AI Learning Hub. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Set the current year in the footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
